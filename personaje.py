@@ -1,3 +1,3 @@
 nombre = 'Dovahkiin'
-vida = 100
-fuerza = 80
+vida = 80
+fuerza = 50
